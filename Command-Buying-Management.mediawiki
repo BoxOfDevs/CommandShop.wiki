@@ -1,0 +1,17 @@
+'''Notice:''' By "buying" a command we mean that the command gets executed whenever the player buys it. The player isn't permanently able to use the command after buying it.
+
+== Setting up a sign: ==
+
+This highly advanced plugin (:P) supports buying commands with one fingertip just by clicking a sign.
+To setup a CommandShop sign, follow the following instructions:
+
+# Create a sign, write the text you want on it (it won't be changed).
+# Use the command <code>/cshop name</code> (replace name with the name of the buyable command you want to setup the sign for) to set yourself in setup mode.
+# Tap the sign.
+# Finished!
+
+Other players can now buy commands just by tapping the sign.
+
+== Setting up the command: ==
+
+No need to setup, players can just use <code>/buycmd name</code> (replace name with the name of the buyable command you want to buy) to buy the specified command.
