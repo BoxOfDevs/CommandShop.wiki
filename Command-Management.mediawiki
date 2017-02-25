@@ -29,8 +29,9 @@ After you created the command you have to set a price for it:
 
 ==== Now you can set the price: ====
 
-Use this command format: <code>/cshop setprice money/item amount/item</code>
+Use this command format: <code>/cshop setprice name money/item amount/item</code>
+Replace "name" with the name of the command you want to set a price to.
 Replace "money/item" with the pay type you want.
 Replace "amount/item" either with the amount of money the players have to pay (e.g. 100) or the item the players have to pay (e.g. diamond:0:10).
 
-Example: <code>/cshop setprice money 10</code> or <code>/cshop setprice item 12:0:5</code>
+Example: <code>/cshop setprice superpowers money 10</code> or <code>/cshop setprice superpowers item 12:0:5</code>
