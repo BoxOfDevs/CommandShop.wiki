@@ -3,4 +3,4 @@
 == Topics: ==
 
 * [[Command Management]] (add/remove commands, set-rice etc.)
-* [[Command Buying Management]] (setup signs etc.)]]
+* [[Command Buying Management]] (setup signs etc.)
