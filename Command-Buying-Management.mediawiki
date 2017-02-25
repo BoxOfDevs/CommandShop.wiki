@@ -14,4 +14,6 @@ Other players can now buy commands just by tapping the sign.
 
 == Setting up the command: ==
 
-No need to setup, players can just use <code>/buycmd name</code> (replace name with the name of the buyable command you want to buy) to buy the specified command.
+No need to setup, players can just use <code>/buycmd name</code> (replace name with the name of the buyable command you want to buy) to buy the specified command because it's enabled for every new command by default!
+
+If you want to disable it, just use <code>/cshop buycmd name false</code> (replace name with the name of the buyable command where you want to disable /buycmd), this can, of course, be reversed by replacing <code>false</code> with <code>true</code>.
