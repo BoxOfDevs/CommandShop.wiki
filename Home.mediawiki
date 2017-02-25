@@ -1,0 +1,6 @@
+'''Welcome to the CommandShop wiki!'''
+
+== Topics: ==
+
+* [[Command Management]] (add/remove commands, set-rice etc.)
+* [[Command Buying Management]] (setup signs etc.)]]
