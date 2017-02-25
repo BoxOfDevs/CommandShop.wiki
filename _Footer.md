@@ -1,1 +1,1 @@
-&copy; 2017 BoxOfDevs Team, under the [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/)
+This wiki is &copy; 2017 BoxOfDevs Team, under the [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/)
