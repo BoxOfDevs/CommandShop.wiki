@@ -6,7 +6,7 @@ This highly advanced plugin (:P) supports buying commands with one fingertip jus
 To setup a CommandShop sign, follow the following instructions:
 
 # Create a sign, write the text you want on it (it won't be changed).
-# Use the command <code>/cshop name</code> (replace name with the name of the buyable command you want to setup the sign for) to set yourself in setup mode.
+# Use the command <code>/cshop sign name</code> (replace name with the name of the buyable command you want to setup the sign for) to set yourself in setup mode.
 # Tap the sign.
 # Finished!
 
