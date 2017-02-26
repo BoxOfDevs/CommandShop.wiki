@@ -12,6 +12,8 @@ To setup a CommandShop sign, follow the following instructions:
 
 Other players can now buy commands just by tapping the sign.
 
+'''Important note:''' When you want to remove a CShop sign, make sure to delete it's information from the config, too!
+
 == Setting up the command: ==
 
 No need to setup, players can just use <code>/buycmd name</code> (replace name with the name of the buyable command you want to buy) to buy the specified command because it's enabled for every new command by default!
