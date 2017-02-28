@@ -2,5 +2,5 @@
 
 == Topics: ==
 
-* [[Command Management]] (add/remove commands, set-rice etc.)
+* [[Command Management]] (add/remove commands, set-price etc.)
 * [[Command Buying Management]] (setup signs etc.)
