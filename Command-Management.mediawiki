@@ -9,7 +9,7 @@
 
 Use this command format: <code>/cshop add name command</code>
 Replace "name" with the name for the command you just thought of.
-Replace "command" with the command to be executed, DON'T put a slash in front of the it.
+Replace "command" with the command to be executed, DON'T put a slash in front of it.
 
 Example: <code>/cshop add superpowers effect {player} regeneration 100 10</code>
 
