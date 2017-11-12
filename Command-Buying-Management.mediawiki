@@ -12,7 +12,7 @@ To setup a CommandShop sign, follow the following instructions:
 
 Other players can now buy commands just by tapping the sign.
 
-'''Important note:''' When you want to remove a CShop sign, make sure to delete it's information from the config, too!
+'''Important note:''' When you want to remove a CShop sign, make sure to '''break the sign itself and not the block it's attached to''' in order to delete it's information from the config!
 
 == Setting up the command: ==
 
