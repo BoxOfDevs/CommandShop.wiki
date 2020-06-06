@@ -23,8 +23,8 @@ After you created the command you have to set a price for it:
 * '''The pay-type of the command:''' This can be ''money'' (player has to pay a specific amount of money for the command to be executed, this works with [https://github.com/onebone/EconomyS/tree/master/EconomyAPI EconomyAPI] only for the time being) or ''item'' (player has to pay a specific count of an item for the command to be executed)
 ** '''When using money:''' The amount of money
 ** '''When using item:''' The item and amount, it must be written in one of the following formats:
-*** '''name:damge:count''' Example: With ''diamond:0:10'' the price will be set to 10 diamonds.
-*** '''id:damge:count''' Example: With ''1:0:64'' the price will be set to 64 stone blocks.
+*** '''name:damage:count''' Example: With ''diamond:0:10'' the price will be set to 10 diamonds.
+*** '''id:damage:count''' Example: With ''1:0:64'' the price will be set to 64 stone blocks.
 '''Notice:''' Damage and count don't have to be set, they default to 0 for damage and 1 for count. Example: ''diamond'' would be enough for the item string.
 
 '''Notice 2:''' A list of item IDs can be found here: https://minecraft.gamepedia.com/Bedrock_Edition_data_values
